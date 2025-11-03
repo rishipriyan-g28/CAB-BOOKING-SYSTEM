@@ -1,0 +1,3 @@
+Customer|praveen|9367132812|perundurai|karappattu|Sedan
+Customer|praveenkarthick|7550204072|perundurai|salem|Luxury
+Customer|Mariamal|9006809009|Dubai Main Road|Usulambatti Bus Stand|Luxury
